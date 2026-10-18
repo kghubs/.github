@@ -1,15 +1,21 @@
-## What does this change do?
+## Description
+[Detailed description]
 
-[One or two sentences describing the change and its purpose]
+## Motivation
+[Why this change is needed]
 
-## Why is this change needed?
+## Implementation
+[How this change was implemented]
 
-[The problem this solves or the improvement it provides]
+## Testing
+[How this was tested]
 
-## How should this be reviewed?
+## Screenshots
+[If applicable]
 
-[What to focus on, what tests to run, any known limitations]
-
-## Related issues
-
-[Links to issues, discussions, or prior PRs]
+## Checklist
+- [ ] I have read the contributing guidelines
+- [ ] I have added tests
+- [ ] I have updated documentation
+- [ ] My code passes linting
+- [ ] I have performed a self-review
